@@ -1,0 +1,15 @@
+[general]
+name=Variable Catchment Access
+description=Calculate variable two-step floating catchment areas from local travel-time tables.
+about=Computes separate adaptive catchment times for supply and demand locations. Uses a sparse origin-destination table with travel times in minutes and returns weighted accessibility, catchment sizes and threshold diagnostics.
+version=0.1.0
+qgisMinimumVersion=3.44
+author=Duixiansheng
+email=yuzh27@outlook.com
+homepage=https://github.com/Duixiansheng/variable-catchment-access-qgis-release
+repository=https://github.com/Duixiansheng/variable-catchment-access-qgis-release
+tracker=https://github.com/Duixiansheng/variable-catchment-access-qgis-release/issues
+hasProcessingProvider=yes
+experimental=True
+tags=accessibility,catchment,spatial analysis
+
